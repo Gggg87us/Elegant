@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Минималистичный магазин Усти</title>
+  <style>
+    /* Общие стили */
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #333;
+      /* Переливающийся градиент */
+      background: linear-gradient(-45deg, #7b5fff, #5fd1ff, #e0aaff, #b0d4ff);
+      background-size: 400% 400%;
+      animation: gradientBG 15s ease infinite;
+      scroll-behavior: smooth;
+    }
+
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* Хедер */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      background: rgba(123, 95, 255, 0.8);
+      color: white;
+      flex-wrap: wrap;
+      backdrop-filter: blur(10px);
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 15px;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .contact {
+      font-size: 14px;
+    }
+
+    /* Главный блок */
+    .hero {
+      text-align: center;
+      padding: 70px 20px;
+      color: #fff;
+      text-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+
+    .hero h1 {
+      font-size: 2.8em;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      padding: 12px 25px;
+      background-color: rgba(95, 209, 255, 0.9);
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: rgba(123, 95, 255, 0.9);
+    }
+
+    /* Блок фоток */
+    #album {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 50px 20px;
+      background: rgba(255, 240, 255, 0.7);
+      backdrop-filter: blur(10px);
+    }
+
+    .photo-card {
+      background-color: white;
+      padding: 20px;
+      border-radius: 15px;
+      width: 260px;
+      text-align: center;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+
+    .photo-card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .photo-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .photo-card h3 {
+      margin: 10px 0 5px;
+      color: #7b5fff;
+    }
+
+    .photo-card p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    /* Форма обратной связи */
+    .form-contact {
+      max-width: 400px;
+      margin: 40px auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      padding: 20px;
+      background: rgba(255,255,255,0.8);
+      border-radius: 15px;
+      backdrop-filter: blur(10px);
+    }
+
+    .form-contact input, .form-contact textarea {
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    .form-contact button {
+      background: #7b5fff;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 500;
+    }
+
+    .form-contact button:hover {
+      background: #5fd1ff;
+    }
+
+    /* Футер */
+    footer {
+      background: rgba(123,95,255,0.8);
+      color: white;
+      text-align: center;
+      padding: 25px 20px;
+      backdrop-filter: blur(10px);
+    }
+
+    .socials a {
+      margin: 0 10px;
+      color: white;
+      font-size: 20px;
+      text-decoration: none;
+    }
+
+    .socials a:hover {
+      color: #5fd1ff;
+    }
+
+    @media (max-width: 900px) {
+      #album {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <img src="https://via.placeholder.com/40" alt="Логотип">
+      <span>Устин Магазин</span>
+    </div>
+    <div class="contact">📞 +7 999 123-45-67</div>
+    <nav>
+      <a href="#hero">Главная</a>
+      <a href="#album">Альбом Усти</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="hero">
+    <h1>Добро пожаловать в мир Усти!</h1>
+    <p>Минималистичный магазин с милыми товарами и приятным дизайном.</p>
+    <a href="#album" class="btn">Альбом Усти</a>
+  </section>
+
+  <section id="album">
+    <div class="photo-card">
+      <img src="https://i.postimg.cc/nz8JZSdD/1000047613.jpg" alt="Устяшкинс">
+      <h3>Устяшкинс</h3>
+      <p>Милый ангел, приносящий радость каждому.</p>
+    </div>
+    <div class="photo-card">
+      <img src="https://images.unsplash.com/photo-1612832021041-2d6c23c92f2d?auto=format&fit=crop&w=260&q=80" alt="Устяшкинс">
+      <h3>Устяшкинс</h3>
+      <p>Милый ангел, приносящий радость каждому.</p>
+    </div>
+    <div class="photo-card">
+      <img src="https://images.unsplash.com/photo-1612831455549-c9b04ffb36a1?auto=format&fit=crop&w=260&q=80" alt="Устяшкинс">
+      <h3>Устяшкинс</h3>
+      <p>Милый ангел, приносящий радость каждому.</p>
+    </div>
+  </section>
+
+  <section id="contact" style="padding: 50px 20px; text-align: center;">
+    <h2>Связаться с нами</h2>
+    <form class="form-contact">
+      <input type="text" placeholder="Ваше имя">
+      <input type="email" placeholder="Email">
+      <textarea rows="5" placeholder="Сообщение"></textarea>
+      <button type="submit">Отправить</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Устин Магазин. Все права защищены.</p>
+    <div class="socials">
+      <a href="#">🐦</a>
+      <a href="#">📘</a>
+      <a href="#">📸</a>
+    </div>
+  </footer>
+
+</body>
+</html>
